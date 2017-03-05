@@ -1,3 +1,5 @@
+# Disable Blogging in WordPress
+
 > Turn WordPress into a non-blogging CMS platform. **Disable Blogging** is a plugin that disables all blog related functionalities (posts, comments, feeds, etc.) on the front-end and back-end. This results in a cleaner and simpler WordPress platform to be used for static websites.
 
 ### Disable all posting & comments functions 
